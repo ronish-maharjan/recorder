@@ -1,0 +1,2525 @@
+{
+  "meta_locale": {
+    "message": "fr"
+  },
+  "app_name": {
+    "message": "Mimik"
+  },
+  "app_store_title": {
+    "message": "Mimik : guides pas-à-pas et tutoriels"
+  },
+  "app_description": {
+    "message": "Enregistrez toute tâche du navigateur en guide pas-à-pas. Éditez, narrez à la voix, exportez en vidéo, PDF ou DOCX. Open source."
+  },
+  "common_loading": {
+    "message": "Chargement…"
+  },
+  "common_cancel": {
+    "message": "Annuler"
+  },
+  "common_save": {
+    "message": "Enregistrer"
+  },
+  "common_delete": {
+    "message": "Supprimer"
+  },
+  "common_back": {
+    "message": "Retour"
+  },
+  "common_continue": {
+    "message": "Continuer"
+  },
+  "common_skip": {
+    "message": "Passer"
+  },
+  "common_export": {
+    "message": "Exporter"
+  },
+  "common_close": {
+    "message": "Fermer"
+  },
+  "common_undo": {
+    "message": "Annuler"
+  },
+  "common_star": {
+    "message": "Ajouter aux favoris"
+  },
+  "common_unstar": {
+    "message": "Retirer des favoris"
+  },
+  "common_restore": {
+    "message": "Restaurer"
+  },
+  "common_updated": {
+    "message": "Mis à jour vers la v$1"
+  },
+  "common_whatsNew": {
+    "message": "Voir les nouveautés"
+  },
+  "sidepanel_connected": {
+    "message": "Connecté"
+  },
+  "sidepanel_connecting": {
+    "message": "Connexion…"
+  },
+  "sidepanel_heroTitle": {
+    "message": "Que voulez-vous capturer ?"
+  },
+  "sidepanel_heroSubtitle": {
+    "message": "Enregistrez automatiquement n'importe quel parcours"
+  },
+  "sidepanel_searchPlaceholder": {
+    "message": "Rechercher des guides…"
+  },
+  "sidepanel_recentLabel": {
+    "message": "Récents"
+  },
+  "sidepanel_notRecordable": {
+    "message": "Ouvrez un site web pour lancer la capture"
+  },
+  "library_noGuidesTitle": {
+    "message": "Pas encore de guide"
+  },
+  "library_noGuidesSub": {
+    "message": "Lancez une capture pour créer votre premier guide"
+  },
+  "library_noStarredTitle": {
+    "message": "Aucun favori"
+  },
+  "library_noStarredSub": {
+    "message": "Ajoutez un guide aux favoris pour le retrouver vite"
+  },
+  "library_trashEmptyTitle": {
+    "message": "La corbeille est vide"
+  },
+  "library_trashEmptySub": {
+    "message": "Tout est nickel !"
+  },
+  "library_noMatchingGuides": {
+    "message": "Aucun guide trouvé"
+  },
+  "library_moveToTrash": {
+    "message": "Mettre à la corbeille"
+  },
+  "library_deletePermanently": {
+    "message": "Supprimer définitivement"
+  },
+  "library_openInFullView": {
+    "message": "Ouvrir en pleine page"
+  },
+  "library_openDashboard": {
+    "message": "Ouvrir le tableau de bord"
+  },
+  "library_openDashboardHint": {
+    "message": "Parcourez, importez et exportez vos guides dans le tableau de bord"
+  },
+  "library_duplicate": {
+    "message": "Dupliquer"
+  },
+  "library_copyOfTitle": {
+    "message": "Copie de $1"
+  },
+  "library_duplicateFailed": {
+    "message": "Impossible de dupliquer ce guide"
+  },
+  "library_collapseSidebar": {
+    "message": "Réduire la barre latérale"
+  },
+  "library_expandSidebar": {
+    "message": "Développer la barre latérale"
+  },
+  "library_allGuides": {
+    "message": "Tous les guides"
+  },
+  "library_starred": {
+    "message": "Favoris"
+  },
+  "library_trash": {
+    "message": "Corbeille"
+  },
+  "library_searchPlaceholder": {
+    "message": "Rechercher des guides…"
+  },
+  "guideme_live": {
+    "message": "En direct"
+  },
+  "guideme_roadblock": {
+    "message": "Étape introuvable sur la page. Faites-la vous-même pour continuer."
+  },
+  "guideme_manualStep": {
+    "message": "Les étapes modifiées ne sont pas détectées. Cliquez sur Suiv. une fois l'étape faite."
+  },
+  "guideme_stepOf": {
+    "message": "Étape $1 sur $2"
+  },
+  "guideme_noDescription": {
+    "message": "Aucune description"
+  },
+  "guideme_prev": {
+    "message": "Préc."
+  },
+  "guideme_next": {
+    "message": "Suiv."
+  },
+  "guideme_finish": {
+    "message": "Terminer"
+  },
+  "guideme_exitTitle": {
+    "message": "Vous partez déjà ?"
+  },
+  "guideme_exitMessage": {
+    "message": "La visite guidée et son affichage sur la page vont se fermer."
+  },
+  "guideme_stay": {
+    "message": "Rester"
+  },
+  "guideme_exit": {
+    "message": "Quitter"
+  },
+  "guideme_guideNotFound": {
+    "message": "Guide introuvable"
+  },
+  "guidemeCompletion_title": {
+    "message": "Et voilà, c'est dans la poche !"
+  },
+  "guidemeCompletion_stepsCompleted": {
+    "message": "$1 étape terminée."
+  },
+  "guidemeCompletion_stepsCompletedPlural": {
+    "message": "Les $1 étapes sont terminées."
+  },
+  "guidemeCompletion_allDone": {
+    "message": "Terminé"
+  },
+  "guidemeCompletion_runAgain": {
+    "message": "Relancer"
+  },
+  "recording_capturePaused": {
+    "message": "Capture en pause"
+  },
+  "recording_capturePausedBlur": {
+    "message": "Mode flou · capture en pause"
+  },
+  "recording_pauseCapture": {
+    "message": "Mettre la capture en pause"
+  },
+  "recording_resumeCapture": {
+    "message": "Reprendre la capture"
+  },
+  "recording_recording": {
+    "message": "Enregistrement · $1 étape"
+  },
+  "recording_recordingPlural": {
+    "message": "Enregistrement · $1 étapes"
+  },
+  "recording_readyTitle": {
+    "message": "Prêt à capturer"
+  },
+  "recording_readySub": {
+    "message": "Cliquez sur la page pour commencer"
+  },
+  "recording_finishRecording": {
+    "message": "Terminer l'enregistrement"
+  },
+  "recording_finish": {
+    "message": "Terminer"
+  },
+  "recording_smartBlur": {
+    "message": "Flou intelligent"
+  },
+  "recording_discard": {
+    "message": "Abandonner"
+  },
+  "recording_deleteStep": {
+    "message": "Supprimer l'étape"
+  },
+  "recording_justNow": {
+    "message": "À l'instant"
+  },
+  "recording_secondsAgo": {
+    "message": "Il y a $1 s"
+  },
+  "recording_minutesAgo": {
+    "message": "Il y a $1 min"
+  },
+  "settings_cardKeyboard": {
+    "message": "Saisie et touches"
+  },
+  "settings_cardKeyboardHint": {
+    "message": "Ce que votre clavier ajoute à un guide."
+  },
+  "settings_shortcutsHint": {
+    "message": "Fonctionnent sur toutes les pages que vous visitez."
+  },
+  "settings_shortcutsChange": {
+    "message": "Modifier dans le navigateur"
+  },
+  "settings_shortcutRecordHint": {
+    "message": "Démarre dans l’onglet que vous regardez."
+  },
+  "settings_shortcutPauseHint": {
+    "message": "Pendant l’enregistrement."
+  },
+  "settings_shortcutCaptureHint": {
+    "message": "Enregistre l’écran comme une étape sans cliquer, pour les menus ouverts."
+  },
+  "settings_shortcutNotSet": {
+    "message": "Non défini"
+  },
+  "settings_shortcutsChangeNote": {
+    "message": "Votre navigateur gère les raccourcis sur sa propre page."
+  },
+  "settings_recordKeys": {
+    "message": "Enregistrer les raccourcis et touches nommées"
+  },
+  "settings_recordKeysHint": {
+    "message": "Ctrl+S, Entrée et autres deviennent des étapes."
+  },
+  "settings_recordTyping": {
+    "message": "Enregistrer ce que vous tapez"
+  },
+  "settings_recordTypingHint": {
+    "message": "Tout ce que vous tapez dans un champ devient une étape."
+  },
+  "settings_microphoneAccess": {
+    "message": "Accès au micro"
+  },
+  "settings_microphoneAccessAsk": {
+    "message": "Votre navigateur demande une fois avant que Mimik puisse vous entendre."
+  },
+  "settings_microphoneAccessAllow": {
+    "message": "Autoriser"
+  },
+  "settings_title": {
+    "message": "Paramètres"
+  },
+  "settings_aiDescriptions": {
+    "message": "Descriptions des étapes"
+  },
+  "settings_aiDescriptionsHint": {
+    "message": "Mimik rédige le texte de chaque étape et nomme votre guide avec votre fournisseur d’IA."
+  },
+  "settings_aiUseFor": {
+    "message": "Utiliser l'IA pour"
+  },
+  "settings_aiForSteps": {
+    "message": "Descriptions des étapes"
+  },
+  "settings_aiForStepsHint": {
+    "message": "Le texte sous chaque capture."
+  },
+  "settings_aiForGuide": {
+    "message": "Titre et résumé du guide"
+  },
+  "settings_aiForGuideHint": {
+    "message": "Rédigés à la fin de l'enregistrement."
+  },
+  "settings_aiUnusedNote": {
+    "message": "Les étapes gardent leurs titres simples et le guide prend le nom du site ou de l'application. La narration et la voix off utilisent toujours votre clé."
+  },
+  "settings_provider": {
+    "message": "Fournisseur"
+  },
+  "settings_model": {
+    "message": "Modèle"
+  },
+  "settings_modelCustom": {
+    "message": "Modèle personnalisé"
+  },
+  "settings_baseUrl": {
+    "message": "URL de base"
+  },
+  "settings_ownServerHintOpenai": {
+    "message": "Fonctionne avec Ollama, LM Studio, vLLM ou tout serveur compatible OpenAI."
+  },
+  "settings_ownServerHintAnthropic": {
+    "message": "Fonctionne avec un proxy LiteLLM ou tout serveur compatible Anthropic."
+  },
+  "settings_apiKey": {
+    "message": "Clé API"
+  },
+  "settings_showKey": {
+    "message": "Afficher la clé"
+  },
+  "settings_hideKey": {
+    "message": "Masquer la clé"
+  },
+  "settings_clearKey": {
+    "message": "Effacer la clé"
+  },
+  "settings_aiLanguage": {
+    "message": "Langue des descriptions"
+  },
+  "settings_aiAdvanced": {
+    "message": "Avancé"
+  },
+  "settings_aiAdvancedHint": {
+    "message": "Consultez et modifiez les prompts envoyés par Mimik."
+  },
+  "settings_aiPromptsTitle": {
+    "message": "Prompts IA"
+  },
+  "settings_aiPromptsHint": {
+    "message": "Modifiez ce que Mimik demande à votre fournisseur d'IA, ou ajoutez vos propres règles en dessous."
+  },
+  "settings_aiPromptLabel": {
+    "message": "Prompt de Mimik"
+  },
+  "settings_aiPromptDefault": {
+    "message": "Par défaut"
+  },
+  "settings_aiPromptEdited": {
+    "message": "Modifié"
+  },
+  "settings_aiPromptReset": {
+    "message": "Réinitialiser le prompt"
+  },
+  "settings_aiInstructionsLabel": {
+    "message": "Vos instructions"
+  },
+  "settings_aiInstructionsPlaceholder": {
+    "message": "p. ex. Rédigez à la deuxième personne. Appelez le produit « Acme »."
+  },
+  "settings_aiCustomised": {
+    "message": "Personnalisé"
+  },
+  "settings_aiReset": {
+    "message": "Réinitialiser"
+  },
+  "settings_aiResetConfirmTitle": {
+    "message": "Réinitialiser « $1 » ?"
+  },
+  "settings_aiResetConfirmMessage": {
+    "message": "Votre prompt modifié et vos instructions pour cette section seront supprimés. Cette action est irréversible."
+  },
+  "settings_aiExamplesSwitched": {
+    "message": "Langue des exemples : $1"
+  },
+  "settings_apiKeys": {
+    "message": "Clés API"
+  },
+  "settings_aiSection": {
+    "message": "IA"
+  },
+  "settings_ownServer": {
+    "message": "Votre propre serveur"
+  },
+  "settings_optional": {
+    "message": "Facultatif"
+  },
+  "settings_serverSpeaks": {
+    "message": "Compatible avec"
+  },
+  "settings_serverHeaders": {
+    "message": "En-têtes"
+  },
+  "settings_headerName": {
+    "message": "Nom de l'en-tête"
+  },
+  "settings_headerValue": {
+    "message": "Valeur"
+  },
+  "settings_addHeader": {
+    "message": "Ajouter un en-tête"
+  },
+  "settings_removeHeader": {
+    "message": "Supprimer l'en-tête"
+  },
+  "settings_protocolOpenai": {
+    "message": "OpenAI"
+  },
+  "settings_protocolAnthropic": {
+    "message": "Anthropic"
+  },
+  "settings_noServer": {
+    "message": "Aucune adresse de serveur pour l'instant."
+  },
+  "settings_voiceServerNeedsOpenai": {
+    "message": "La narration demande un serveur compatible OpenAI."
+  },
+  "settings_transcriptionModel": {
+    "message": "Modèle de transcription"
+  },
+  "settings_noKeyFor": {
+    "message": "Aucune clé $1 pour l'instant."
+  },
+  "settings_addOneInKeys": {
+    "message": "Ajoutez-en une dans Clés API."
+  },
+  "settings_addKey": {
+    "message": "Ajouter une clé"
+  },
+  "settings_noKey": {
+    "message": "Pas de clé"
+  },
+  "settings_voiceover": {
+    "message": "Voix off de la vidéo"
+  },
+  "settings_voiceoverHint": {
+    "message": "Mimik lit le texte de chaque étape par-dessus la vidéo exportée."
+  },
+  "settings_voiceoverServerNeedsOpenai": {
+    "message": "La voix off demande un serveur compatible OpenAI."
+  },
+  "settings_voiceSample": {
+    "message": "Tester la voix"
+  },
+  "settings_voiceSampleStop": {
+    "message": "Arrêter"
+  },
+  "settings_voiceSampleLoading": {
+    "message": "Génération du test…"
+  },
+  "settings_voiceSampleText": {
+    "message": "Voici comment sonnera la voix off de vos guides."
+  },
+  "settings_voiceSampleFailed": {
+    "message": "Le test a échoué : $1"
+  },
+  "settings_voiceSampleUnreadable": {
+    "message": "La réponse n’est pas un son que Mimik sait lire."
+  },
+  "settings_voiceSampleCheckVoice": {
+    "message": "Le serveur n’a donné aucune raison. Vérifiez que ce modèle propose une voix de ce nom."
+  },
+  "settings_voice": {
+    "message": "Voix"
+  },
+  "settings_voiceNarrationHint": {
+    "message": "Décrivez le parcours à voix haute et Mimik rédige chaque étape à partir de ce que vous avez dit."
+  },
+  "settings_voiceNarration": {
+    "message": "Narration vocale"
+  },
+  "settings_aiNoKey": {
+    "message": "Sans clé API, les étapes reçoivent des descriptions simples basées sur des règles."
+  },
+  "settings_microphone": {
+    "message": "Micro"
+  },
+  "settings_microphoneDefault": {
+    "message": "Micro par défaut du système"
+  },
+  "settings_microphoneNeedsAccess": {
+    "message": "Autorisez l'accès au micro pour voir le nom de vos appareils."
+  },
+  "settings_microphoneGrantAccess": {
+    "message": "Autoriser l'accès au micro"
+  },
+  "settings_microphoneNone": {
+    "message": "Aucun micro trouvé. Branchez-en un pour le voir ici."
+  },
+  "settings_microphoneUnavailable": {
+    "message": "Micro indisponible"
+  },
+  "settings_microphoneMissing": {
+    "message": "Le micro choisi n'est pas branché. Utilisation du micro par défaut du système."
+  },
+  "settings_microphoneTest": {
+    "message": "Tester le micro"
+  },
+  "settings_microphoneStatusAllowed": {
+    "message": "Autorisé"
+  },
+  "settings_microphoneStatusBlocked": {
+    "message": "Bloqué"
+  },
+  "settings_microphoneStatusPending": {
+    "message": "Pas encore autorisé"
+  },
+  "settings_microphoneBlocked": {
+    "message": "Micro bloqué. Cliquez sur l'icône à gauche de la barre d'adresse et réglez Micro sur Autoriser."
+  },
+  "settings_microphoneUnblockHow": {
+    "message": "Comment le débloquer ?"
+  },
+  "settings_microphoneTestStop": {
+    "message": "Arrêter le test"
+  },
+  "settings_microphoneTestFailed": {
+    "message": "Impossible d'ouvrir ce micro. Essayez-en un autre."
+  },
+  "settings_targetColor": {
+    "message": "Mise en évidence des clics"
+  },
+  "settings_brandColor": {
+    "message": "Couleur de marque"
+  },
+  "settings_targetColorHint": {
+    "message": "Le contour tracé autour de l'élément cliqué."
+  },
+  "settings_brandColorHint": {
+    "message": "Accents des guides exportés."
+  },
+  "settings_branding": {
+    "message": "Image de marque des exports"
+  },
+  "settings_logoAndFooter": {
+    "message": "Logo et pied de page"
+  },
+  "settings_logoAndFooterHint": {
+    "message": "Apparaît sur chaque guide que vous exportez."
+  },
+  "settings_brandLogo": {
+    "message": "Logo"
+  },
+  "settings_uploadLogo": {
+    "message": "Téléverser un logo"
+  },
+  "settings_replaceLogo": {
+    "message": "Remplacer"
+  },
+  "settings_removeLogo": {
+    "message": "Supprimer le logo"
+  },
+  "settings_footerLine": {
+    "message": "Ligne de pied de page"
+  },
+  "settings_footerLinePlaceholder": {
+    "message": "p. ex. Confidentiel · Usage interne"
+  },
+  "settings_footerPresetConfidential": {
+    "message": "Confidentiel · Usage interne"
+  },
+  "settings_footerPresetNoDistribute": {
+    "message": "Ne pas diffuser"
+  },
+  "settings_attribution": {
+    "message": "Afficher « Made with Mimik »"
+  },
+  "settings_saveSettings": {
+    "message": "Enregistrer les paramètres"
+  },
+  "settings_saved": {
+    "message": "Enregistré"
+  },
+  "settings_validatingKey": {
+    "message": "Vérification de la clé…"
+  },
+  "settings_keyValid": {
+    "message": "Clé API vérifiée."
+  },
+  "settings_keyChecking": {
+    "message": "Vérification…"
+  },
+  "settings_keyVerified": {
+    "message": "Vérifiée"
+  },
+  "settings_keyRejected": {
+    "message": "Refusée"
+  },
+  "settings_keyOffline": {
+    "message": "Injoignable"
+  },
+  "settings_keyCheckModel": {
+    "message": "Vérifiez le modèle"
+  },
+  "settings_keyInvalid": {
+    "message": "Le fournisseur a refusé cette clé. Vérifiez-la et réessayez."
+  },
+  "settings_keyModelRequired": {
+    "message": "Choisissez un modèle avant de vérifier cette clé."
+  },
+  "settings_keyModelInvalid": {
+    "message": "Le modèle sélectionné n'est pas disponible chez ce fournisseur."
+  },
+  "settings_checkKey": {
+    "message": "Vérifier la clé"
+  },
+  "settings_keyCannotSpend": {
+    "message": "Cette clé n'a pas de crédits. Seuls les modèles gratuits fonctionneront."
+  },
+  "settings_keyUnreachable": {
+    "message": "Impossible de joindre le fournisseur. Vérifiez votre connexion."
+  },
+  "settings_modelsFound": {
+    "message": "$1 modèles disponibles"
+  },
+  "settings_smartBlur": {
+    "message": "Flou intelligent"
+  },
+  "settings_version": {
+    "message": "Version $1"
+  },
+  "settings_reportBug": {
+    "message": "Signaler un bug"
+  },
+  "settings_machineTranslated": {
+    "message": "Cette langue a été traduite par IA, certaines formulations peuvent donc sembler maladroites. Vous voyez une erreur ? Ouvrez une pull request sur GitHub."
+  },
+  "settings_fixTranslation": {
+    "message": "Corriger une traduction"
+  },
+  "settings_languageBeta": {
+    "message": "Bêta"
+  },
+  "settings_aboutSection": {
+    "message": "À propos"
+  },
+  "settings_appearance": {
+    "message": "Apparence"
+  },
+  "settings_appearanceHint": {
+    "message": "Clair, sombre ou comme votre système."
+  },
+  "settings_recordingControls": {
+    "message": "Commandes d’enregistrement"
+  },
+  "settings_recordingControlsHint": {
+    "message": "Où s’affichent Terminer, Pause et votre dernière étape pendant l’enregistrement. Avec la carte, la page garde toute sa largeur."
+  },
+  "settings_recordingInPanel": {
+    "message": "Panneau latéral"
+  },
+  "settings_recordingInCard": {
+    "message": "Carte sur la page"
+  },
+  "settings_themeSystem": {
+    "message": "Système"
+  },
+  "settings_themeLight": {
+    "message": "Clair"
+  },
+  "settings_themeDark": {
+    "message": "Sombre"
+  },
+  "settings_starCtaTitle": {
+    "message": "Vous aimez Mimik ?"
+  },
+  "settings_starCtaMessage": {
+    "message": "Une étoile sur GitHub aide d'autres personnes à découvrir Mimik."
+  },
+  "settings_starOnGithub": {
+    "message": "Mettre une étoile sur GitHub"
+  },
+  "blurPresets_email": {
+    "message": "E-mail"
+  },
+  "blurPresets_phoneNumbers": {
+    "message": "Numéros de téléphone"
+  },
+  "blurPresets_ssn": {
+    "message": "SSN"
+  },
+  "blurPresets_creditCard": {
+    "message": "Carte bancaire"
+  },
+  "blurPresets_ipAddress": {
+    "message": "Adresse IP"
+  },
+  "blurPresets_macAddress": {
+    "message": "Adresse MAC"
+  },
+  "desktop_collapse": {
+    "message": "Réduire"
+  },
+  "desktop_expand": {
+    "message": "Développer"
+  },
+  "desktop_starting": {
+    "message": "Démarrage…"
+  },
+  "desktop_capturingStep": {
+    "message": "Capture de l’étape $1"
+  },
+  "desktop_tipArmed": {
+    "message": "Chaque clic est enregistré comme une étape."
+  },
+  "desktop_tipPaused": {
+    "message": "Rien n’est enregistré pendant la pause."
+  },
+  "desktop_tipWaiting": {
+    "message": "Votre premier clic apparaîtra ici."
+  },
+  "desktop_tipLabel": {
+    "message": "Astuce :"
+  },
+  "desktop_hintStartStop": {
+    "message": "appuyez sur $1 pour démarrer et arrêter."
+  },
+  "desktop_hintCapture": {
+    "message": "appuyez sur $1 pour capturer sans cliquer."
+  },
+  "desktop_micAccessAsk": {
+    "message": "macOS demande une fois avant que Mimik puisse vous entendre."
+  },
+  "desktop_micAccessRefused": {
+    "message": "Refusé. Activez Mimik dans Confidentialité et sécurité."
+  },
+  "desktop_armed": {
+    "message": "Prêt"
+  },
+  "desktop_screenshotDelay": {
+    "message": "Délai de capture"
+  },
+  "desktop_keepClicksBeyondArea": {
+    "message": "Capturer les clics hors de la zone"
+  },
+  "desktop_keepClicksBeyondAreaHint": {
+    "message": "En mode Zone, les clics hors de la zone deviennent aussi des étapes, cadrées sur la zone."
+  },
+  "desktop_guideInApp": {
+    "message": "Guide dans $1"
+  },
+  "desktop_capturingSection": {
+    "message": "Capture"
+  },
+  "desktop_milliseconds": {
+    "message": "ms"
+  },
+  "desktop_captureMode": {
+    "message": "Quoi capturer"
+  },
+  "desktop_modeWindow": {
+    "message": "Fenêtre"
+  },
+  "desktop_modeScreen": {
+    "message": "Écran"
+  },
+  "desktop_modeArea": {
+    "message": "Zone"
+  },
+  "desktop_drawArea": {
+    "message": "Faites glisser pour tracer la zone de capture"
+  },
+  "desktop_startSheetTitle": {
+    "message": "Démarrer une capture"
+  },
+  "desktop_permissionsTitle": {
+    "message": "Autoriser Mimik à enregistrer"
+  },
+  "desktop_permissionsIntro": {
+    "message": "Mimik a besoin de deux autorisations avant de pouvoir enregistrer."
+  },
+  "desktop_permissionAccessibility": {
+    "message": "Accessibilité"
+  },
+  "desktop_permissionAccessibilityHint": {
+    "message": "Permet à Mimik de voir où vous cliquez et ce que vous tapez."
+  },
+  "desktop_permissionScreen": {
+    "message": "Enregistrement de l’écran"
+  },
+  "desktop_permissionScreenHint": {
+    "message": "Permet à Mimik de prendre la capture de chaque étape."
+  },
+  "desktop_permissionScreenRestart": {
+    "message": "Redémarrez Mimik pour finir de l’activer."
+  },
+  "desktop_permissionRestart": {
+    "message": "Redémarrer Mimik"
+  },
+  "desktop_moreStepsAfter": {
+    "message": "Les nouvelles étapes sont insérées après l'étape $1."
+  },
+  "desktop_moreStepsFirst": {
+    "message": "Les nouvelles étapes sont insérées avant l'étape 1."
+  },
+  "desktop_startButton": {
+    "message": "Démarrer"
+  },
+  "desktop_shortcutsSection": {
+    "message": "Raccourcis"
+  },
+  "desktop_generalSection": {
+    "message": "Général"
+  },
+  "desktop_appLanguage": {
+    "message": "Langue de l’application"
+  },
+  "desktop_appLanguageHint": {
+    "message": "La langue des écrans de Mimik. Les descriptions des étapes ont leur propre réglage de langue."
+  },
+  "desktop_languageSystem": {
+    "message": "Comme le système"
+  },
+  "desktop_cardLanguage": {
+    "message": "Langue"
+  },
+  "desktop_cardStartup": {
+    "message": "Démarrage"
+  },
+  "desktop_cardUpdates": {
+    "message": "Mises à jour"
+  },
+  "desktop_startAtLogin": {
+    "message": "Lancer à l’ouverture de session"
+  },
+  "desktop_startAtLoginHint": {
+    "message": "Mimik s’ouvre dans la zone de notification, sans fenêtre."
+  },
+  "desktop_startAtLoginHintMac": {
+    "message": "Mimik s’ouvre à l’ouverture de votre session."
+  },
+  "desktop_version": {
+    "message": "Version $1"
+  },
+  "desktop_versionHint": {
+    "message": "Mimik recherche les mises à jour pendant qu'il est ouvert."
+  },
+  "desktop_checkUpdates": {
+    "message": "Rechercher des mises à jour"
+  },
+  "desktop_lastChecked": {
+    "message": "Dernière vérification : $1"
+  },
+  "desktop_checking": {
+    "message": "Vérification…"
+  },
+  "desktop_downloading": {
+    "message": "Téléchargement $1 %"
+  },
+  "desktop_restartToUpdate": {
+    "message": "Redémarrer pour mettre à jour"
+  },
+  "desktop_versionAvailable": {
+    "message": "Version $1 disponible"
+  },
+  "desktop_versionDownloaded": {
+    "message": "Version $1 téléchargée"
+  },
+  "desktop_tryAgain": {
+    "message": "Réessayer"
+  },
+  "desktop_updatesUnavailable": {
+    "message": "Les mises à jour ne sont pas encore disponibles pour cette version"
+  },
+  "desktop_restart": {
+    "message": "Redémarrer"
+  },
+  "desktop_trayChecking": {
+    "message": "Recherche de mises à jour…"
+  },
+  "desktop_trayDownloading": {
+    "message": "Téléchargement de la mise à jour $1 %"
+  },
+  "desktop_trayQuit": {
+    "message": "Quitter Mimik"
+  },
+  "desktop_trayRecording": {
+    "message": "Mimik enregistre. Cliquez pour terminer."
+  },
+  "desktop_cannotRecord": {
+    "message": "Mimik ne peut pas enregistrer"
+  },
+  "desktop_needsX11": {
+    "message": "Pour enregistrer d'autres applications, il faut une session X11. Déconnectez-vous, choisissez une session Xorg ou X11 sur l'écran de connexion, puis relancez Mimik. Pour enregistrer dans le navigateur, utilisez l'extension Mimik."
+  },
+  "desktop_getExtension": {
+    "message": "Obtenir l'extension"
+  },
+  "desktop_updateReady": {
+    "message": "Mise à jour prête"
+  },
+  "desktop_updateReadyMessage": {
+    "message": "Redémarrez Mimik pour installer la version $1."
+  },
+  "desktop_later": {
+    "message": "Plus tard"
+  },
+  "desktop_updateFailed": {
+    "message": "Impossible de joindre le serveur de mises à jour"
+  },
+  "desktop_upToDate": {
+    "message": "Mimik est à jour"
+  },
+  "desktop_cardScreenshots": {
+    "message": "Captures d’écran"
+  },
+  "desktop_cardGlobalKeys": {
+    "message": "Touches globales"
+  },
+  "desktop_cardGlobalKeysHint": {
+    "message": "Prises à toutes les applications tant que Mimik est en cours d’exécution."
+  },
+  "desktop_zoomLevel": {
+    "message": "Zoomer vers le clic"
+  },
+  "desktop_zoomLevelHint": {
+    "message": "Les nouveaux enregistrements partent d’ici. Automatique garde toutes les étapes à la même taille."
+  },
+  "desktop_zoomAuto": {
+    "message": "Automatique"
+  },
+  "desktop_zoomGuide": {
+    "message": "Zoom"
+  },
+  "desktop_typingDebounce": {
+    "message": "Clôturer l'étape de saisie après"
+  },
+  "desktop_typingDebounceHint": {
+    "message": "Une pause de cette durée clôt l’étape de saisie."
+  },
+  "desktop_cardScreenshotsHint": {
+    "message": "Ce que montre la capture de chaque étape."
+  },
+  "desktop_captureModeHint": {
+    "message": "Fenêtre suit l’application sur laquelle vous cliquez."
+  },
+  "desktop_screenshotDelayHint": {
+    "message": "Attente avant la capture, pour les menus animés."
+  },
+  "desktop_seconds": {
+    "message": "s"
+  },
+  "desktop_shortcutRecord": {
+    "message": "Démarrer ou terminer un enregistrement"
+  },
+  "desktop_shortcutPause": {
+    "message": "Mettre en pause ou reprendre"
+  },
+  "desktop_shortcutCapture": {
+    "message": "Capturer une étape maintenant"
+  },
+  "desktop_shortcutPress": {
+    "message": "Appuyez sur les touches…"
+  },
+  "desktop_shortcutClear": {
+    "message": "Effacer"
+  },
+  "guide_guideMe": {
+    "message": "Guidez-moi"
+  },
+  "guide_untitled": {
+    "message": "Guide sans titre"
+  },
+  "guide_writingTitle": {
+    "message": "Rédaction du titre à partir de vos étapes..."
+  },
+  "guide_writingDescription": {
+    "message": "Rédaction d’une description…"
+  },
+  "guide_notFound": {
+    "message": "Guide introuvable."
+  },
+  "guide_stepCount": {
+    "message": "$1 étape"
+  },
+  "guide_stepCountPlural": {
+    "message": "$1 étapes"
+  },
+  "guide_pageOf": {
+    "message": "$1 / $2"
+  },
+  "guide_onDomain": {
+    "message": "Guide sur $1"
+  },
+  "guide_newGuide": {
+    "message": "Nouveau guide"
+  },
+  "sort_recentFirst": {
+    "message": "Plus récents"
+  },
+  "sort_oldestFirst": {
+    "message": "Plus anciens"
+  },
+  "sort_alphaAZ": {
+    "message": "A–Z"
+  },
+  "sort_mostSteps": {
+    "message": "Plus d'étapes"
+  },
+  "sort_gridView": {
+    "message": "Vue grille"
+  },
+  "sort_listView": {
+    "message": "Vue liste"
+  },
+  "search_recent": {
+    "message": "Récents"
+  },
+  "search_results": {
+    "message": "$1 guides"
+  },
+  "search_resultsOne": {
+    "message": "1 guide"
+  },
+  "search_noMatch": {
+    "message": "Aucun guide ne correspond à « $1 »"
+  },
+  "search_noMatchHint": {
+    "message": "Essayez un mot du titre du guide."
+  },
+  "search_noGuidesYet": {
+    "message": "Pas encore de guide"
+  },
+  "confirmDelete_title": {
+    "message": "Supprimer ce guide ?"
+  },
+  "confirmDelete_message": {
+    "message": "Il sera supprimé définitivement. Pas de retour en arrière."
+  },
+  "confirmDelete_confirm": {
+    "message": "Supprimer définitivement"
+  },
+  "editor_guideHost": {
+    "message": "Adresse du site web"
+  },
+  "editor_guideHostInvalid": {
+    "message": "Saisissez une adresse web comme https://example.com"
+  },
+  "editor_backToLibrary": {
+    "message": "Retour à la bibliothèque"
+  },
+  "editor_openInDashboard": {
+    "message": "Ouvrir"
+  },
+  "editor_openInDashboardHint": {
+    "message": "Ouvrir dans le tableau de bord pour modifier ou exporter"
+  },
+  "editor_guideMe": {
+    "message": "Guidez-moi"
+  },
+  "editor_guideMeUnavailable": {
+    "message": "Aucune étape rejouable dans ce guide"
+  },
+  "editor_deleteThisStep": {
+    "message": "Supprimer cette étape ?"
+  },
+  "editor_selectStep": {
+    "message": "Sélectionner l'étape"
+  },
+  "editor_selectedCount": {
+    "message": "$1 sélectionné(s)"
+  },
+  "editor_deleteSelectedStep": {
+    "message": "Supprimer $1 étape sélectionnée ?"
+  },
+  "editor_deleteSelectedSteps": {
+    "message": "Supprimer $1 étapes sélectionnées ?"
+  },
+  "editor_copyTo": {
+    "message": "Copier vers"
+  },
+  "editor_deselect": {
+    "message": "Désélectionner"
+  },
+  "editor_copyStepTo": {
+    "message": "Copier 1 étape vers…"
+  },
+  "editor_copyStepsTo": {
+    "message": "Copier $1 étapes vers…"
+  },
+  "editor_copyStepsHint": {
+    "message": "Les captures, le flou et les modifications sont copiés. Ce guide reste inchangé."
+  },
+  "editor_searchGuidesToCopyTo": {
+    "message": "Rechercher des guides par titre"
+  },
+  "editor_allGuides": {
+    "message": "Tous les guides"
+  },
+  "editor_sameSite": {
+    "message": "Même site"
+  },
+  "editor_sameApp": {
+    "message": "Même app"
+  },
+  "editor_newGuide": {
+    "message": "Nouveau guide"
+  },
+  "editor_noGuidesToCopyTo": {
+    "message": "Aucun guide ne correspond"
+  },
+  "editor_copyStep": {
+    "message": "Copier 1 étape"
+  },
+  "editor_copySteps": {
+    "message": "Copier $1 étapes"
+  },
+  "editor_copyStepsFailed": {
+    "message": "Impossible de copier ces étapes. Réessayez."
+  },
+  "editor_stepCopied": {
+    "message": "1 étape copiée depuis « $2 »"
+  },
+  "editor_stepsCopied": {
+    "message": "$1 étapes copiées depuis « $2 »"
+  },
+  "editor_newStep": {
+    "message": "Nouveau"
+  },
+  "editor_replayUnconfirmed": {
+    "message": "Ce clic n'a peut-être pas atteint la page pendant l'enregistrement."
+  },
+  "editor_copyScreenshot": {
+    "message": "Copier la capture"
+  },
+  "editor_screenshotCopied": {
+    "message": "Copiée"
+  },
+  "editor_copyScreenshotFailed": {
+    "message": "Impossible de copier la capture. Réessayez."
+  },
+  "editor_duplicate": {
+    "message": "Dupliquer"
+  },
+  "editor_duplicateStep": {
+    "message": "Dupliquer l’étape"
+  },
+  "editor_duplicateBelow": {
+    "message": "Dupliquer en dessous"
+  },
+  "editor_duplicateAbove": {
+    "message": "Dupliquer au-dessus"
+  },
+  "editor_duplicateToStep": {
+    "message": "À l’étape"
+  },
+  "editor_duplicateGo": {
+    "message": "OK"
+  },
+  "editor_duplicateLandsAt": {
+    "message": "étape $1"
+  },
+  "editor_duplicateFailed": {
+    "message": "Impossible de dupliquer. Réessayez."
+  },
+  "editor_noScreenshot": {
+    "message": "Pas de capture"
+  },
+  "editor_edit": {
+    "message": "Modifier"
+  },
+  "editor_done": {
+    "message": "Terminé"
+  },
+  "editor_versionHistory": {
+    "message": "Historique des versions"
+  },
+  "editor_moreActions": {
+    "message": "Plus d'actions"
+  },
+  "editor_generateDescription": {
+    "message": "Générer une description"
+  },
+  "editor_regenerateDescription": {
+    "message": "Régénérer la description"
+  },
+  "editor_generatingDescription": {
+    "message": "Génération…"
+  },
+  "editor_descriptionPlaceholder": {
+    "message": "Ajouter une description"
+  },
+  "editor_descriptionErrorNoApiKey": {
+    "message": "Ajoutez une clé API d'IA dans les Paramètres pour générer des descriptions."
+  },
+  "editor_descriptionErrorNoSteps": {
+    "message": "Ce guide n'a aucune étape décrite à résumer."
+  },
+  "editor_descriptionErrorFailed": {
+    "message": "Impossible de générer une description. Réessayez."
+  },
+  "editor_descriptionErrorSaveFailed": {
+    "message": "Impossible d'enregistrer la nouvelle description. Réessayez."
+  },
+  "editor_writingStepDescription": {
+    "message": "Rédaction de la description…"
+  },
+  "editor_transcribingStepDescription": {
+    "message": "Transcription de ce que vous avez dit…"
+  },
+  "editor_rewriteAskAi": {
+    "message": "Demander à l'IA"
+  },
+  "editor_rewritePlaceholder": {
+    "message": "Dites à l'IA comment modifier ce texte…"
+  },
+  "editor_rewriteEnter": {
+    "message": "Entrée"
+  },
+  "editor_rewriteShorter": {
+    "message": "Plus court"
+  },
+  "editor_rewriteDetail": {
+    "message": "Plus de détails"
+  },
+  "editor_rewriteGrammar": {
+    "message": "Corriger la grammaire"
+  },
+  "editor_rewriteFormal": {
+    "message": "Plus formel"
+  },
+  "editor_rewriteCasual": {
+    "message": "Plus décontracté"
+  },
+  "editor_rewriteReplace": {
+    "message": "Remplacer"
+  },
+  "editor_rewriteDiscard": {
+    "message": "Abandonner"
+  },
+  "editor_rewriteErrorNoApiKey": {
+    "message": "Ajoutez une clé API d'IA dans les Paramètres pour réécrire du texte."
+  },
+  "editor_rewriteErrorFailed": {
+    "message": "Impossible de réécrire la sélection. Réessayez."
+  },
+  "editor_rewriteErrorStale": {
+    "message": "Le texte a changé. Sélectionnez-le à nouveau."
+  },
+  "editor_restoreSpoken": {
+    "message": "Restaurer ce que vous avez dit"
+  },
+  "capture_recordSteps": {
+    "message": "Enregistrer des étapes"
+  },
+  "capture_moreStepsTitle": {
+    "message": "Capturer d'autres étapes"
+  },
+  "capture_moreStepsBody": {
+    "message": "Les nouvelles étapes sont insérées ici. Choisissez l'onglet à enregistrer."
+  },
+  "capture_newCaptureBody": {
+    "message": "Choisissez l'onglet à enregistrer."
+  },
+  "capture_startCapture": {
+    "message": "Lancer la capture"
+  },
+  "capture_noRecordableTabs": {
+    "message": "Aucun onglet enregistrable n'est ouvert dans cette fenêtre."
+  },
+  "blocks_add": {
+    "message": "Ajouter un bloc"
+  },
+  "blocks_heading": {
+    "message": "Titre"
+  },
+  "blocks_callout": {
+    "message": "Note"
+  },
+  "blocks_headingPlaceholder": {
+    "message": "Titre de section"
+  },
+  "blocks_calloutPlaceholder": {
+    "message": "Écrivez une note"
+  },
+  "blocks_deleteHeading": {
+    "message": "Supprimer ce titre ?"
+  },
+  "blocks_deleteCallout": {
+    "message": "Supprimer cette note ?"
+  },
+  "blocks_variantInfo": {
+    "message": "Information"
+  },
+  "blocks_variantWarning": {
+    "message": "Avertissement"
+  },
+  "blocks_variantError": {
+    "message": "Erreur"
+  },
+  "blocks_variantSuccess": {
+    "message": "Succès"
+  },
+  "blocks_variantCustom": {
+    "message": "Personnalisé"
+  },
+  "history_title": {
+    "message": "Historique des versions"
+  },
+  "history_current": {
+    "message": "Actuelle"
+  },
+  "history_restore": {
+    "message": "Restaurer"
+  },
+  "history_unchangedVersions": {
+    "message": "Versions inchangées ($1)"
+  },
+  "history_readOnlyBanner": {
+    "message": "Vous consultez une version antérieure. Fermez l'historique des versions pour revenir."
+  },
+  "history_loadError": {
+    "message": "Impossible de charger l'historique des versions. Réessayez."
+  },
+  "history_restoreError": {
+    "message": "Impossible de restaurer. Réessayez dans un instant."
+  },
+  "history_storageFull": {
+    "message": "Espace insuffisant pour enregistrer un point d'annulation. Supprimez un guide et réessayez."
+  },
+  "history_empty": {
+    "message": "Aucune version antérieure. Modifiez le guide pour en créer une."
+  },
+  "history_nameVersion": {
+    "message": "Nommer cette version"
+  },
+  "history_namePlaceholder": {
+    "message": "Nom de la version"
+  },
+  "history_allVersions": {
+    "message": "Toutes les versions"
+  },
+  "history_namedOnly": {
+    "message": "Versions nommées uniquement"
+  },
+  "history_emptyNamed": {
+    "message": "Aucune version nommée pour l'instant."
+  },
+  "history_renameError": {
+    "message": "Impossible d'enregistrer ce nom. Réessayez."
+  },
+  "history_changeTitle": {
+    "message": "Titre modifié"
+  },
+  "history_changeStepAdded": {
+    "message": "$1 étape ajoutée"
+  },
+  "history_changeStepsAdded": {
+    "message": "$1 étapes ajoutées"
+  },
+  "history_changeStepRemoved": {
+    "message": "$1 étape supprimée"
+  },
+  "history_changeStepsRemoved": {
+    "message": "$1 étapes supprimées"
+  },
+  "history_changeStepEdited": {
+    "message": "$1 étape modifiée"
+  },
+  "history_changeStepsEdited": {
+    "message": "$1 étapes modifiées"
+  },
+  "history_changeStepReordered": {
+    "message": "Étapes réordonnées"
+  },
+  "history_changeLink": {
+    "message": "$1 lien modifié"
+  },
+  "history_changeLinks": {
+    "message": "$1 liens modifiés"
+  },
+  "history_changeImageReplaced": {
+    "message": "$1 image remplacée"
+  },
+  "history_changeImagesReplaced": {
+    "message": "$1 images remplacées"
+  },
+  "history_changeImageCropped": {
+    "message": "$1 image recadrée"
+  },
+  "history_changeImagesCropped": {
+    "message": "$1 images recadrées"
+  },
+  "history_changeImageAnnotated": {
+    "message": "$1 image annotée"
+  },
+  "history_changeImagesAnnotated": {
+    "message": "$1 images annotées"
+  },
+  "history_changeImageBlurred": {
+    "message": "$1 image floutée"
+  },
+  "history_changeImagesBlurred": {
+    "message": "$1 images floutées"
+  },
+  "history_changeAltText": {
+    "message": "Texte alternatif modifié"
+  },
+  "emptyGuide_title": {
+    "message": "Ce guide est vide"
+  },
+  "emptyGuide_subtitle": {
+    "message": "Enregistrez des étapes pour le remplir"
+  },
+  "blurPanel_title": {
+    "message": "Flou intelligent"
+  },
+  "blurPanel_manualMode": {
+    "message": "Mode manuel"
+  },
+  "blurPanel_selectElements": {
+    "message": "Sélectionnez les éléments à flouter"
+  },
+  "blurPanel_clickToBlur": {
+    "message": "Cliquer pour flouter"
+  },
+  "blurPanel_done": {
+    "message": "Terminé"
+  },
+  "blurPanel_doneResume": {
+    "message": "Terminé · Reprendre l'enregistrement"
+  },
+  "blurPanel_resetAll": {
+    "message": "Tout réinitialiser"
+  },
+  "screenshotView_zoomIn": {
+    "message": "Zoom avant"
+  },
+  "screenshotView_zoomOut": {
+    "message": "Zoom arrière"
+  },
+  "screenshotView_saved": {
+    "message": "Enregistré"
+  },
+  "screenshotView_editMenu": {
+    "message": "Modifier la capture"
+  },
+  "screenshotView_downloadEdited": {
+    "message": "Image modifiée"
+  },
+  "screenshotView_downloadOriginal": {
+    "message": "Image originale"
+  },
+  "screenshotView_edit": {
+    "message": "Modifier"
+  },
+  "screenshotView_addImage": {
+    "message": "Ajouter une image"
+  },
+  "screenshotView_replaceImage": {
+    "message": "Remplacer l'image"
+  },
+  "screenshotView_replaceHint": {
+    "message": "Choisissez une nouvelle image pour cette étape"
+  },
+  "screenshotView_replaceDrop": {
+    "message": "Cliquez pour parcourir ou déposez une image ici"
+  },
+  "screenshotView_replaceFormats": {
+    "message": "PNG, JPG ou WebP"
+  },
+  "screenshotView_download": {
+    "message": "Télécharger"
+  },
+  "screenshotView_deleteImage": {
+    "message": "Supprimer l'image"
+  },
+  "screenshotView_deleteConfirm": {
+    "message": "Supprimer cette capture ? Cette action est irréversible."
+  },
+  "screenshotView_imageDeleted": {
+    "message": "Image supprimée"
+  },
+  "screenshotView_altButton": {
+    "message": "ALT"
+  },
+  "screenshotView_altLabel": {
+    "message": "Texte alternatif"
+  },
+  "screenshotView_altPlaceholder": {
+    "message": "Décrivez cette image pour les lecteurs d'écran"
+  },
+  "annotationEditor_title": {
+    "message": "Modifier la capture"
+  },
+  "annotationEditor_toolBox": {
+    "message": "Rectangle"
+  },
+  "annotationEditor_toolArrow": {
+    "message": "Flèche"
+  },
+  "annotationEditor_toolText": {
+    "message": "Texte"
+  },
+  "annotationEditor_toolSelect": {
+    "message": "Sélectionner"
+  },
+  "annotationEditor_addTarget": {
+    "message": "Ajouter la cible de clic"
+  },
+  "annotationEditor_toolRedact": {
+    "message": "Masquer"
+  },
+  "annotationEditor_toolCrop": {
+    "message": "Recadrer"
+  },
+  "annotationEditor_colorLabel": {
+    "message": "Couleur"
+  },
+  "annotationEditor_textPlaceholder": {
+    "message": "Écrivez quelque chose…"
+  },
+  "annotationEditor_targetBorder": {
+    "message": "Style de bordure"
+  },
+  "annotationEditor_modeAnnotate": {
+    "message": "Annoter"
+  },
+  "annotationEditor_toolLine": {
+    "message": "Ligne"
+  },
+  "annotationEditor_duplicate": {
+    "message": "Dupliquer"
+  },
+  "annotationEditor_toolEllipse": {
+    "message": "Ellipse"
+  },
+  "annotationEditor_lineColor": {
+    "message": "Couleur du trait"
+  },
+  "annotationEditor_fillColor": {
+    "message": "Couleur de remplissage"
+  },
+  "annotationEditor_lineWidth": {
+    "message": "Épaisseur"
+  },
+  "annotationEditor_cornerRadius": {
+    "message": "Rayon des angles"
+  },
+  "annotationEditor_font": {
+    "message": "Police"
+  },
+  "annotationEditor_bold": {
+    "message": "Gras"
+  },
+  "annotationEditor_italic": {
+    "message": "Italique"
+  },
+  "annotationEditor_lineHeight": {
+    "message": "Interligne"
+  },
+  "annotationEditor_width_none": {
+    "message": "Sans contour"
+  },
+  "annotationEditor_width_xs": {
+    "message": "Très fin"
+  },
+  "annotationEditor_width_sm": {
+    "message": "Fin"
+  },
+  "annotationEditor_width_ms": {
+    "message": "Moyen fin"
+  },
+  "annotationEditor_width_md": {
+    "message": "Moyen"
+  },
+  "annotationEditor_width_ml": {
+    "message": "Moyen épais"
+  },
+  "annotationEditor_width_lg": {
+    "message": "Épais"
+  },
+  "annotationEditor_width_xl": {
+    "message": "Très épais"
+  },
+  "annotationEditor_zoom": {
+    "message": "Zoom"
+  },
+  "annotationEditor_cropHint": {
+    "message": "Faites glisser pour recadrer, ou un coin pour redimensionner"
+  },
+  "annotationEditor_resetCrop": {
+    "message": "Réinitialiser"
+  },
+  "annotationEditor_arrowEnd": {
+    "message": "Extrémité de flèche"
+  },
+  "annotationEditor_fontSize": {
+    "message": "Taille de police"
+  },
+  "annotationEditor_undo": {
+    "message": "Annuler"
+  },
+  "annotationEditor_redo": {
+    "message": "Rétablir"
+  },
+  "annotationEditor_end_none": {
+    "message": "Aucune"
+  },
+  "annotationEditor_end_bar": {
+    "message": "Barre"
+  },
+  "annotationEditor_end_arrow": {
+    "message": "Flèche"
+  },
+  "annotationEditor_end_arrow_solid": {
+    "message": "Flèche pleine"
+  },
+  "annotationEditor_end_circle": {
+    "message": "Cercle"
+  },
+  "annotationEditor_end_circle_solid": {
+    "message": "Cercle plein"
+  },
+  "annotationEditor_end_square": {
+    "message": "Carré"
+  },
+  "annotationEditor_end_square_solid": {
+    "message": "Carré plein"
+  },
+  "annotationEditor_done": {
+    "message": "Terminé"
+  },
+  "exportPreview_voiceover": {
+    "message": "Voix off"
+  },
+  "exportPreview_voiceoverHint": {
+    "message": "Lit chaque étape à voix haute. Chaque étape reste à l'écran jusqu'à la fin de la voix."
+  },
+  "exportPreview_audio": {
+    "message": "Audio"
+  },
+  "exportPreview_audioSilent": {
+    "message": "Muet"
+  },
+  "exportPreview_audioNarrated": {
+    "message": "Narré"
+  },
+  "exportPreview_voiceoverNoKey": {
+    "message": "Ajoutez une clé de voix off ou votre propre serveur dans les Paramètres pour sonoriser les vidéos."
+  },
+  "exportPreview_videoLength": {
+    "message": "Durée de la vidéo $1"
+  },
+  "exportPreview_videoLengthVoice": {
+    "message": "Durée de la vidéo $1 → $2 avec voix off"
+  },
+  "exportPreview_voiceoverCost": {
+    "message": "$1 clips · environ $2 caractères à synthétiser"
+  },
+  "exportPreview_voiceoverFailed": {
+    "message": "La voix off a échoué. Vérifiez la clé API dans les Paramètres."
+  },
+  "exportPreview_voiceoverNoAudioCodec": {
+    "message": "La vidéo est muette. Ce navigateur ne peut pas ajouter d'audio aux vidéos."
+  },
+  "exportPreview_voiceoverNoKeySkip": {
+    "message": "La vidéo est muette. Ajoutez une clé API de voix off dans les Paramètres."
+  },
+  "exportPreview_voiceoverNothingToSay": {
+    "message": "La vidéo est muette. Ce guide n'a aucun texte à lire à voix haute."
+  },
+  "exportPreview_narrating": {
+    "message": "Narration de l'étape $1 sur $2"
+  },
+  "exportPreview_preparingVoiceover": {
+    "message": "Préparation de la voix off"
+  },
+  "exportPreview_stepDescriptions": {
+    "message": "Légendes des étapes"
+  },
+  "exportPreview_stepDescriptionsHint": {
+    "message": "Incruster le texte de l'étape sur chaque image"
+  },
+  "exportPreview_stepNumbers": {
+    "message": "Numéros des étapes"
+  },
+  "exportPreview_stepNumbersHint": {
+    "message": "Faire précéder la légende de chaque étape de son numéro dans la vidéo et le GIF"
+  },
+  "exportPreview_resolution": {
+    "message": "Qualité vidéo"
+  },
+  "exportPreview_gifQuality": {
+    "message": "Qualité du GIF"
+  },
+  "exportPreview_gif_low": {
+    "message": "Basse"
+  },
+  "exportPreview_gif_medium": {
+    "message": "Moyenne"
+  },
+  "exportPreview_gif_high": {
+    "message": "Haute"
+  },
+  "exportPreview_res_720p": {
+    "message": "720p"
+  },
+  "exportPreview_res_1080p": {
+    "message": "1080p"
+  },
+  "exportPreview_title": {
+    "message": "Aperçu de l'export"
+  },
+  "exportPreview_cover": {
+    "message": "Page de couverture"
+  },
+  "exportPreview_coverHint": {
+    "message": "Une première page avec le titre et les détails"
+  },
+  "exportPreview_screenshots": {
+    "message": "Captures"
+  },
+  "exportPreview_screenshotsHint": {
+    "message": "Désactivez pour un document compact, texte seul"
+  },
+  "exportPreview_stepUrls": {
+    "message": "Liens des étapes"
+  },
+  "exportPreview_stepUrlsHint": {
+    "message": "Affiche l'adresse de la page de chaque étape"
+  },
+  "exportPreview_imageScale": {
+    "message": "Taille des captures"
+  },
+  "exportPreview_scale_small": {
+    "message": "Petite"
+  },
+  "exportPreview_scale_medium": {
+    "message": "Moyenne"
+  },
+  "exportPreview_scale_large": {
+    "message": "Grande"
+  },
+  "exportPreview_download": {
+    "message": "Exporter $1"
+  },
+  "exportPreview_rendering": {
+    "message": "Mise à jour de l'aperçu"
+  },
+  "exportPreview_videoReady": {
+    "message": "$1 étapes · environ $2 min de vidéo"
+  },
+  "exportPreview_videoReadyHint": {
+    "message": "Les guides longs ne sont pas encodés automatiquement. L'aperçu couvre toutes les étapes."
+  },
+  "exportPreview_videoGenerate": {
+    "message": "Générer l'aperçu"
+  },
+  "exportPreview_modeDocument": {
+    "message": "Document"
+  },
+  "exportPreview_modeVideo": {
+    "message": "Vidéo"
+  },
+  "exportPreview_encodingVideo": {
+    "message": "Encodage de l'aperçu vidéo"
+  },
+  "exportPreview_videoFailed": {
+    "message": "Impossible de créer l'aperçu vidéo"
+  },
+  "exportPreview_bundle": {
+    "message": "Fichier Mimik"
+  },
+  "exportPreview_bundleHint": {
+    "message": "Un fichier .mimik qu'une autre personne peut importer et modifier"
+  },
+  "exportPreview_bundleStripInputs": {
+    "message": "Retirer le texte saisi"
+  },
+  "exportPreview_bundleStripInputsHint": {
+    "message": "Le retire du texte des étapes et des liens. Les captures montrent toujours ce qui était à l'écran."
+  },
+  "exportPreview_bundleUrls": {
+    "message": "Détail des liens"
+  },
+  "exportPreview_url_origin": {
+    "message": "Site"
+  },
+  "exportPreview_url_path": {
+    "message": "Page"
+  },
+  "exportPreview_url_full": {
+    "message": "Complet"
+  },
+  "exportPreview_bundleRedactionNote": {
+    "message": "Les zones floutées sont effacées des images exportées."
+  },
+  "exportPreview_bundleTypedWarning": {
+    "message": "$1 capture montre du texte que vous avez saisi. Floutez-la avant de partager."
+  },
+  "exportPreview_bundleTypedWarningPlural": {
+    "message": "$1 captures montrent du texte que vous avez saisi. Floutez-les avant de partager."
+  },
+  "videoPlayer_stepCount": {
+    "message": "$1 étapes"
+  },
+  "videoPlayer_previousStep": {
+    "message": "Étape précédente"
+  },
+  "videoPlayer_nextStep": {
+    "message": "Étape suivante"
+  },
+  "videoPlayer_speed": {
+    "message": "Vitesse de lecture"
+  },
+  "videoPlayer_mute": {
+    "message": "Couper le son"
+  },
+  "videoPlayer_unmute": {
+    "message": "Activer le son"
+  },
+  "videoPlayer_spoken": {
+    "message": "Étape narrée"
+  },
+  "videoPlayer_play": {
+    "message": "Lecture"
+  },
+  "videoPlayer_pause": {
+    "message": "Pause"
+  },
+  "videoPlayer_fullscreen": {
+    "message": "Plein écran"
+  },
+  "videoPlayer_exitFullscreen": {
+    "message": "Quitter le plein écran"
+  },
+  "exportMenu_docx": {
+    "message": "DOCX"
+  },
+  "exportMenu_html": {
+    "message": "HTML"
+  },
+  "exportMenu_markdown": {
+    "message": "Markdown"
+  },
+  "exportMenu_pdf": {
+    "message": "PDF"
+  },
+  "exportMenu_gif": {
+    "message": "GIF"
+  },
+  "exportMenu_video": {
+    "message": "Vidéo"
+  },
+  "exportMenu_cancelProgress": {
+    "message": "Annuler · $1 %"
+  },
+  "exportMenu_bundle": {
+    "message": "Fichier Mimik"
+  },
+  "onboarding_getStarted": {
+    "message": "C'est parti"
+  },
+  "onboarding_blurTitle": {
+    "message": "Flou intelligent"
+  },
+  "onboarding_openMimik": {
+    "message": "Ouvrir Mimik"
+  },
+  "onboarding_letterHello": {
+    "message": "Encore une chose 👋"
+  },
+  "onboarding_letterNote": {
+    "message": "Un mot de l'équipe 👋"
+  },
+  "onboarding_letterThanks": {
+    "message": "Il fallait qu'on vous le dise : $1 Ces dernières semaines, les étoiles GitHub de Mimik ont explosé, et c'est entièrement grâce à vous. Vous l'avez partagé avec vos amis, vos collègues et vos communautés, et nous n'en revenons pas."
+  },
+  "onboarding_letterThankYou": {
+    "message": "merci."
+  },
+  "onboarding_letterWorld": {
+    "message": "Le plus beau dans l'aventure Mimik, c'est de voir comment des gens du monde entier l'utilisent. Nous espérons qu'il continuera à vous faire gagner du temps et de l'argent, et à garder vos données là où elles doivent être : chez vous. Une idée, une demande de fonctionnalité ou un retour ? $1. Nous lisons absolument tout."
+  },
+  "onboarding_letterSayHi": {
+    "message": "Venez nous dire bonjour sur GitHub"
+  },
+  "onboarding_letterNewsTitle": {
+    "message": "🚀 Grande nouvelle : Mimik Desktop est là !"
+  },
+  "onboarding_letterNewsBody": {
+    "message": "Tout ce que vous aimez dans l'extension Mimik, désormais directement sur votre ordinateur."
+  },
+  "onboarding_letterNewsAction": {
+    "message": "Télécharger Mimik Desktop"
+  },
+  "onboarding_letterNewsBeta": {
+    "message": "Bêta"
+  },
+  "onboarding_letterPromiseTitle": {
+    "message": "D'abord, une promesse"
+  },
+  "onboarding_letterPromise": {
+    "message": "Mimik restera toujours gratuit et sous licence MIT. Pas de piège ni d'accès payant plus tard. C'est notre promesse, à vous et à la formidable communauté qui grandit autour du projet."
+  },
+  "onboarding_letterAskTitle": {
+    "message": "Et une petite demande 🙏"
+  },
+  "onboarding_letterAskIntro": {
+    "message": "C'est grâce à vous que Mimik grandit, alors continuez comme ça :"
+  },
+  "onboarding_letterAskWrite": {
+    "message": "Parlez-en sur votre blog, votre newsletter ou vos réseaux (surtout Reddit, on adore Reddit !)"
+  },
+  "onboarding_letterAskVideo": {
+    "message": "Faites un tutoriel ou une démo sur YouTube"
+  },
+  "onboarding_letterAskFriend": {
+    "message": "Parlez-en à un ami ou un collègue qui va adorer"
+  },
+  "onboarding_letterSponsor": {
+    "message": "Chaque article, vidéo et mention aide plus de gens à découvrir Mimik, et nous les voyons et les adorons tous. Envie d'aller encore plus loin ? Vous pouvez $1. Chaque soutien, petit ou grand, aide le projet à prospérer."
+  },
+  "onboarding_letterSponsorLink": {
+    "message": "sponsoriser Mimik sur GitHub"
+  },
+  "onboarding_letterSignoff": {
+    "message": "Avec toute notre affection,"
+  },
+  "onboarding_letterTeam": {
+    "message": "L'équipe Westpoint ❤️"
+  },
+  "onboarding_helloTitle": {
+    "message": "Merci d'avoir installé Mimik !"
+  },
+  "onboarding_helloMessage": {
+    "message": "Faites une tâche une fois, comme d'habitude, et Mimik transforme chaque clic en étape avec capture d'écran. Configurons-le, ça prend une minute."
+  },
+  "onboarding_chipDevice": {
+    "message": "Fonctionne sur votre appareil"
+  },
+  "onboarding_chipAccount": {
+    "message": "Sans compte"
+  },
+  "onboarding_chipFree": {
+    "message": "Gratuit et MIT"
+  },
+  "onboarding_loginWelcome": {
+    "message": "Bon retour"
+  },
+  "onboarding_loginReady": {
+    "message": "Mimik est prêt"
+  },
+  "onboarding_writeTitle": {
+    "message": "Comment Mimik doit-il rédiger vos étapes ?"
+  },
+  "onboarding_writeMessage": {
+    "message": "Chaque clic devient une étape avec une capture d'écran. Choisissez comment son texte est rédigé. Vous pouvez changer cela à tout moment dans les Paramètres."
+  },
+  "onboarding_basicTitle": {
+    "message": "Titres simples"
+  },
+  "onboarding_basicMessage": {
+    "message": "Des titres clairs d'après ce que vous avez cliqué. Fonctionne tout de suite, rien à configurer."
+  },
+  "onboarding_basicBest": {
+    "message": "Idéal pour essayer Mimik maintenant"
+  },
+  "onboarding_basicExample": {
+    "message": "Cliquer sur \"Facturation\""
+  },
+  "onboarding_aiChoiceTitle": {
+    "message": "Descriptions IA"
+  },
+  "onboarding_aiChoiceMessage": {
+    "message": "Des phrases complètes rédigées par votre fournisseur d'IA, avec votre propre clé. Active aussi la narration vocale."
+  },
+  "onboarding_aiChoiceMessageNoVoice": {
+    "message": "Des phrases complètes rédigées par votre fournisseur d'IA, avec votre propre clé."
+  },
+  "onboarding_aiBest": {
+    "message": "Idéal pour les guides que vous partagez"
+  },
+  "onboarding_aiExample": {
+    "message": "Ouvrez Facturation pour voir vos factures et votre abonnement"
+  },
+  "onboarding_exampleMeta": {
+    "message": "Étape 2 · Facturation"
+  },
+  "onboarding_recordTitle": {
+    "message": "Où placer les commandes d'enregistrement ?"
+  },
+  "onboarding_recordMessage": {
+    "message": "Terminer, Pause et votre dernière étape restent à portée de main pendant l'enregistrement. Vous pouvez changer cela à tout moment dans les Paramètres."
+  },
+  "onboarding_panelMessage": {
+    "message": "Un panneau à côté de la page avec vos commandes et vos étapes. Il s'ouvre quand vous cliquez sur l'icône Mimik."
+  },
+  "onboarding_panelBest": {
+    "message": "Idéal sur un grand écran"
+  },
+  "onboarding_cardMessage": {
+    "message": "Une petite carte flotte au-dessus de la page, qui garde ainsi toute sa largeur. Cliquez sur l'icône Mimik pour l'afficher."
+  },
+  "onboarding_cardBest": {
+    "message": "Idéal sur un ordinateur portable"
+  },
+  "onboarding_keyPrivacy": {
+    "message": "Votre clé reste sur cet appareil et ne va qu'au fournisseur que vous choisissez."
+  },
+  "onboarding_voiceToggleTitle": {
+    "message": "Narration vocale"
+  },
+  "onboarding_voiceToggleHint": {
+    "message": "Dites ce que vous faites, Mimik le rattache à l'étape suivante."
+  },
+  "onboarding_voiceNeedsKey": {
+    "message": "La narration utilise OpenAI ou Groq pour la transcription. Ajoutez une clé pour l'un des deux."
+  },
+  "onboarding_makeTitle": {
+    "message": "À votre image"
+  },
+  "onboarding_makeMessage": {
+    "message": "Tout est facultatif. Vous pourrez tout modifier plus tard dans les Paramètres."
+  },
+  "onboarding_brandTitle": {
+    "message": "Votre marque sur les exports"
+  },
+  "onboarding_brandHint": {
+    "message": "Votre logo et votre couleur sur chaque guide PDF et HTML que vous exportez."
+  },
+  "onboarding_blurHint": {
+    "message": "Floutez les informations sensibles des captures avant que quoi que ce soit ne quitte votre appareil."
+  },
+  "onboarding_readyTitle": {
+    "message": "Tout est prêt pour capturer"
+  },
+  "onboarding_readyStepOpen": {
+    "message": "Ouvrez Mimik"
+  },
+  "onboarding_readyStepStart": {
+    "message": "Cliquez sur « Lancer la capture »"
+  },
+  "onboarding_readyStepClick": {
+    "message": "Réalisez votre tâche en cliquant"
+  },
+  "onboarding_readyStepGuide": {
+    "message": "Obtenez un guide pas à pas"
+  },
+  "onboarding_pinHere": {
+    "message": "Épinglez-le ici"
+  },
+  "onboarding_pinCardTitle": {
+    "message": "Épinglez Mimik pour y accéder facilement"
+  },
+  "onboarding_pinCardMessage": {
+    "message": "Cliquez sur l'icône puzzle à côté de la barre d'adresse et épinglez Mimik à votre barre d'outils."
+  },
+  "onboarding_pinMenuTitle": {
+    "message": "Extensions"
+  },
+  "onboarding_trayTitle": {
+    "message": "Mimik vit dans votre zone de notification"
+  },
+  "onboarding_trayMessage": {
+    "message": "Lancez une capture depuis l'icône Mimik à côté de l'horloge, ou appuyez sur $1 depuis n'importe quelle application."
+  },
+  "onboarding_menuBarTitle": {
+    "message": "Mimik vit dans votre barre des menus"
+  },
+  "onboarding_menuBarMessage": {
+    "message": "Lancez une capture depuis l'icône Mimik en haut de votre écran, ou appuyez sur $1 depuis n'importe quelle application."
+  },
+  "onboarding_starCardTitle": {
+    "message": "Gratuit et MIT, pour toujours"
+  },
+  "onboarding_starCardMessage": {
+    "message": "Pas de compte, pas d'accès payant. Une étoile sur GitHub aide d'autres personnes à découvrir Mimik."
+  },
+  "onboarding_demoApp": {
+    "message": "Acme Admin"
+  },
+  "onboarding_demoTitle": {
+    "message": "Inviter un collègue"
+  },
+  "onboarding_demoField": {
+    "message": "E-mail"
+  },
+  "onboarding_demoButton": {
+    "message": "Envoyer l'invitation"
+  },
+  "onboarding_demoStepType": {
+    "message": "Saisir \"ana@acme.com\" dans E-mail"
+  },
+  "onboarding_demoStepClick": {
+    "message": "Cliquer sur \"Envoyer l'invitation\""
+  },
+  "onboarding_demoPlusStep": {
+    "message": "+1 étape"
+  },
+  "onboarding_demoGuideMeta": {
+    "message": "2 étapes · à l'instant"
+  },
+  "steps_pressKey": {
+    "message": "Appuyer sur $1 dans \"$2\""
+  },
+  "steps_toggleCheckbox": {
+    "message": "Cocher \"$1\""
+  },
+  "steps_select": {
+    "message": "Sélectionner \"$1\""
+  },
+  "steps_enter": {
+    "message": "Saisir dans \"$1\""
+  },
+  "steps_toggleSwitch": {
+    "message": "Activer/désactiver \"$1\""
+  },
+  "steps_clickLink": {
+    "message": "Cliquer sur le lien « $1 »"
+  },
+  "steps_click": {
+    "message": "Cliquer sur \"$1\""
+  },
+  "steps_clickHere": {
+    "message": "Cliquer ici"
+  },
+  "steps_rightClick": {
+    "message": "Clic droit sur \"$1\""
+  },
+  "steps_rightClickHere": {
+    "message": "Clic droit ici"
+  },
+  "steps_typeIntoField": {
+    "message": "Saisir dans le champ $1 \"$2\""
+  },
+  "steps_typeInto": {
+    "message": "Saisir dans \"$1\""
+  },
+  "steps_type": {
+    "message": "Saisir \"$1\""
+  },
+  "steps_typeSecret": {
+    "message": "Saisir le mot de passe"
+  },
+  "steps_copyFrom": {
+    "message": "Copier depuis \"$1\""
+  },
+  "steps_pasteInto": {
+    "message": "Coller dans \"$1\""
+  },
+  "steps_cutFrom": {
+    "message": "Couper depuis \"$1\""
+  },
+  "steps_drag": {
+    "message": "Glisser \"$1\""
+  },
+  "steps_typeValueInto": {
+    "message": "Saisir \"$1\" dans $2"
+  },
+  "steps_clearField": {
+    "message": "Effacer $1"
+  },
+  "steps_textField": {
+    "message": "champ de texte"
+  },
+  "steps_navigate": {
+    "message": "Aller à la page"
+  },
+  "steps_defaultAction": {
+    "message": "$1 $2"
+  },
+  "export_guideLabel": {
+    "message": "GUIDE"
+  },
+  "export_endLabel": {
+    "message": "GUIDE TERMINÉ"
+  },
+  "export_stepsRange": {
+    "message": "Étapes $1–$2 sur $3"
+  },
+  "export_stepOf": {
+    "message": "Étape $1 sur $2"
+  },
+  "export_madeWith": {
+    "message": "Made with Mimik"
+  },
+  "export_created": {
+    "message": "Créé"
+  },
+  "export_source": {
+    "message": "Source"
+  },
+  "export_step": {
+    "message": "Étape"
+  },
+  "export_steps": {
+    "message": "Étapes"
+  },
+  "export_stepLabel": {
+    "message": "Étape $1"
+  },
+  "export_stepsCount": {
+    "message": "$1 étapes"
+  },
+  "export_createdLabel": {
+    "message": "Créé le $1"
+  },
+  "export_sourceLabel": {
+    "message": "Source : $1"
+  },
+  "voice_turnOn": {
+    "message": "Activer la narration vocale"
+  },
+  "voice_turnOff": {
+    "message": "Désactiver la narration vocale"
+  },
+  "voice_needsApiKey": {
+    "message": "La narration nécessite une clé API"
+  },
+  "voice_pausedWithCapture": {
+    "message": "La narration est en pause avec la capture"
+  },
+  "voice_micStarting": {
+    "message": "Démarrage du micro…"
+  },
+  "voice_micHearing": {
+    "message": "Mimik vous entend"
+  },
+  "voice_micQuiet": {
+    "message": "Aucun son"
+  },
+  "voice_nextRecording": {
+    "message": "La narration vocale est activée et démarrera au prochain enregistrement."
+  },
+  "voice_orderHint": {
+    "message": "Dites ce que vous allez faire, puis faites-le. Vos paroles sont rattachées à l'action suivante."
+  },
+  "voice_transcribing": {
+    "message": "Transcription de votre narration…"
+  },
+  "voice_transcribingHint": {
+    "message": "Les descriptions des étapes se mettront à jour à la fin."
+  },
+  "voice_narrated": {
+    "message": "Narration ajoutée à $1 étape."
+  },
+  "voice_narratedPlural": {
+    "message": "Narration ajoutée à $1 étapes."
+  },
+  "voice_narratedNone": {
+    "message": "Aucune narration ne correspond à une étape."
+  },
+  "voice_narratedUnscored": {
+    "message": "Votre serveur n'a renvoyé aucun score de confiance, la narration n'a donc pas été utilisée."
+  },
+  "voice_guideSafe": {
+    "message": "Votre guide et vos captures ne sont pas affectés."
+  },
+  "voice_openSettings": {
+    "message": "Ouvrir les Paramètres"
+  },
+  "voice_errorPermissionDenied": {
+    "message": "L'accès au micro a été bloqué."
+  },
+  "voice_errorNoDevice": {
+    "message": "Aucun micro trouvé."
+  },
+  "voice_errorNoAudio": {
+    "message": "Le micro n'a capté aucun son."
+  },
+  "voice_errorMissingApiKey": {
+    "message": "La narration nécessite une clé API de transcription."
+  },
+  "voice_errorServerNotReady": {
+    "message": "La narration nécessite une adresse de serveur qui utilise le protocole OpenAI."
+  },
+  "voice_errorStreamEnded": {
+    "message": "Le micro s'est coupé en cours d'enregistrement."
+  },
+  "voice_errorNotRecording": {
+    "message": "La narration n'était pas active."
+  },
+  "voice_errorAlreadyRecording": {
+    "message": "La narration était déjà en cours."
+  },
+  "voice_errorUnsupported": {
+    "message": "Ce navigateur ne peut pas enregistrer de narration vocale."
+  },
+  "voice_errorUnknown": {
+    "message": "La narration s'est arrêtée de façon inattendue."
+  },
+  "micPermission_title": {
+    "message": "Autoriser l'accès au micro"
+  },
+  "micPermission_checkingMessage": {
+    "message": "Vérification de l'accès au micro…"
+  },
+  "micPermission_promptingMessage": {
+    "message": "Choisissez Autoriser dans la demande du navigateur. Cet onglet se ferme tout seul."
+  },
+  "micPermission_grantedTitle": {
+    "message": "Micro prêt"
+  },
+  "micPermission_grantedMessage": {
+    "message": "Retour en cours."
+  },
+  "micPermission_deniedTitle": {
+    "message": "L'accès au micro est bloqué"
+  },
+  "micPermission_deniedMessage": {
+    "message": "Cliquez sur l'icône à gauche de la barre d'adresse, réglez Micro sur Autoriser, puis réessayez."
+  },
+  "micPermission_retry": {
+    "message": "Réessayer"
+  },
+  "micPermission_privacy": {
+    "message": "L'audio est envoyé à votre fournisseur de transcription. Mimik ne le conserve jamais."
+  },
+  "aiStatus_rejected": {
+    "message": "$1 a refusé votre clé API."
+  },
+  "aiStatus_noCredits": {
+    "message": "Votre compte $1 n'a pas de crédits."
+  },
+  "aiStatus_rateLimited": {
+    "message": "$1 limite les requêtes de Mimik."
+  },
+  "aiStatus_modelInvalid": {
+    "message": "$1 ne propose pas ce modèle à votre compte."
+  },
+  "aiStatus_quota": {
+    "message": "Cette requête était trop volumineuse pour ce modèle."
+  },
+  "aiStatus_network": {
+    "message": "Impossible de joindre $1."
+  },
+  "aiStatus_unknown": {
+    "message": "$1 a refusé la requête."
+  },
+  "aiStatus_actionCheckKey": {
+    "message": "Vérifiez votre clé dans les Paramètres."
+  },
+  "aiStatus_actionAddCredits": {
+    "message": "Ajoutez des crédits, puis revérifiez la clé."
+  },
+  "aiStatus_actionWait": {
+    "message": "Attendez un instant avant d'enregistrer d'autres étapes."
+  },
+  "aiStatus_actionPickModel": {
+    "message": "Choisissez un autre modèle dans les Paramètres."
+  },
+  "aiStatus_actionConnection": {
+    "message": "Vérifiez votre connexion."
+  },
+  "stepSource_ai": {
+    "message": "IA"
+  },
+  "stepSource_voice": {
+    "message": "Voix"
+  },
+  "stepSource_basic": {
+    "message": "Simple"
+  },
+  "stepSource_edited": {
+    "message": "Modifiée"
+  },
+  "stepSource_hint": {
+    "message": "D'où vient cette description"
+  },
+  "import_title": {
+    "message": "Importer un guide"
+  },
+  "import_dialogDescription": {
+    "message": "Vérifiez un fichier de guide avant de l'ajouter à votre bibliothèque"
+  },
+  "import_button": {
+    "message": "Importer"
+  },
+  "import_dropHere": {
+    "message": "Déposez un fichier .mimik pour l'importer"
+  },
+  "import_reading": {
+    "message": "Lecture du fichier"
+  },
+  "import_confirm": {
+    "message": "Ajouter à la bibliothèque"
+  },
+  "import_cancel": {
+    "message": "Annuler"
+  },
+  "import_guideMeHint": {
+    "message": "Enregistré sur $1. « Guidez-moi » ne le rejoue que sur ce site."
+  },
+  "import_noteRedacted": {
+    "message": "Les zones floutées ont été supprimées par l'auteur et ne peuvent pas être récupérées."
+  },
+  "import_noteInputs": {
+    "message": "Le texte saisi dans les champs n'a pas été inclus."
+  },
+  "import_noteUrls": {
+    "message": "Les liens ont été réduits à l'adresse de la page."
+  },
+  "import_noteUrlsOrigin": {
+    "message": "Les liens ont été réduits à l'adresse du site."
+  },
+  "import_errorUnreadable": {
+    "message": "Impossible d'ouvrir ce fichier. Il est peut-être endommagé ou incomplet."
+  },
+  "import_errorNotABundle": {
+    "message": "Ce n'est pas un fichier Mimik. Choisissez un fichier exporté depuis Mimik."
+  },
+  "import_errorVersion": {
+    "message": "Ce fichier a été créé avec une version plus récente de Mimik. Mettez Mimik à jour, puis réessayez."
+  },
+  "import_errorEmpty": {
+    "message": "Ce fichier ne contient aucune étape."
+  },
+  "import_errorFailed": {
+    "message": "Impossible d'enregistrer le guide dans votre bibliothèque. Réessayez de l'importer."
+  },
+  "transcript_title": {
+    "message": "Transcription"
+  },
+  "transcript_empty": {
+    "message": "Rien n'a été dit dans cet enregistrement."
+  },
+  "transcript_loadError": {
+    "message": "Impossible de charger la transcription. Réessayez."
+  },
+  "transcript_filterAll": {
+    "message": "Tout ($1)"
+  },
+  "transcript_filterUnused": {
+    "message": "Non utilisé ($1)"
+  },
+  "transcript_privacyNote": {
+    "message": "Conservée sur cet appareil. Jamais incluse dans les guides exportés, et supprimée avec le guide."
+  },
+  "transcript_usedInStep": {
+    "message": "Étape $1"
+  },
+  "transcript_readOnlyHint": {
+    "message": "Activez Modifier dans la barre du haut pour ajouter ces lignes à une étape."
+  },
+  "transcript_notUsed": {
+    "message": "Non utilisé"
+  },
+  "transcript_filteredOut": {
+    "message": "Filtré"
+  },
+  "transcript_addToStep": {
+    "message": "Ajouter à l'étape $1"
+  },
+  "transcript_copyAll": {
+    "message": "Tout copier"
+  },
+  "transcript_download": {
+    "message": "Télécharger"
+  },
+  "transcript_delete": {
+    "message": "Supprimer la transcription"
+  },
+  "transcript_confirmDelete": {
+    "message": "Supprimer cette transcription ? Cette action est irréversible."
+  },
+  "stepKind_click": {
+    "message": "Clic"
+  },
+  "stepKind_type": {
+    "message": "Saisie"
+  },
+  "stepKind_key": {
+    "message": "Touche"
+  },
+  "stepKind_navigate": {
+    "message": "Page"
+  },
+  "stepKind_note": {
+    "message": "Note"
+  },
+  "outline_title": {
+    "message": "Sommaire"
+  },
+  "outline_untitledStep": {
+    "message": "Étape sans titre"
+  },
+  "outline_moreSelected": {
+    "message": "+$1"
+  },
+  "outline_instructions": {
+    "message": "Appuyez sur Espace pour saisir une étape. Déplacez-la avec les flèches, déposez-la avec Espace ou annulez avec Échap."
+  },
+  "outline_pickedUp": {
+    "message": "$1 saisie"
+  },
+  "outline_movedOver": {
+    "message": "$1 déplacée sur $2"
+  },
+  "outline_droppedOver": {
+    "message": "$1 déposée sur $2"
+  },
+  "outline_dropped": {
+    "message": "$1 déposée"
+  },
+  "outline_cancelled": {
+    "message": "Déplacement de $1 annulé"
+  },
+  "outline_selected": {
+    "message": "Sélectionnée"
+  }
+}

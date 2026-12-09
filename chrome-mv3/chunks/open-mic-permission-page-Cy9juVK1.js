@@ -1,0 +1,1 @@
+import{c as e,m as t,p as n}from"./voice-message-JZFSoZb5.js";import"./send-message-NOQEc_3s.js";import"./local-voice-host-BYn81rkU.js";async function r(){return(await t.tabs.query({active:!0,lastFocusedWindow:!0}))[0]}var i=`/mic-permission.html`;function a(t){let r=n(t===void 0?i:`${i}?tabId=${t}`);return e({url:r,active:!0})}export{r as n,a as t};

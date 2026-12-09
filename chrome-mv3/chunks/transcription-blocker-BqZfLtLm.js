@@ -1,0 +1,1 @@
+function e(e){return e.provider===`server`?!!e.baseUrl:e.apiKey.length>0}function t(t){return t&&e(t)?null:t?.provider===`server`?`server-not-ready`:`missing-api-key`}export{t};
