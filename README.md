@@ -104,7 +104,9 @@ Scroll down to **Video Voice Over**:
 
 ## Demo Video
 
-https://github.com/ronish-maharjan/recorder/blob/main/images/demo.mp4
+https://github.com/user-attachments/assets/9568ba66-67b6-4f6a-8419-fcc3761931c9
+
+
 
 > [!NOTE]
 > This repository uses the [Woof Voice Model](https://loyal.ai/woof).
