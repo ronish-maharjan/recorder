@@ -1,1 +1,0 @@
-import{i as e}from"./voice-message-JZFSoZb5.js";function t(t,n){if(typeof n!=`object`||!n)return!1;let r=n;return r.target===t&&typeof r.type==`string`&&Object.hasOwn(e,r.type)}export{t};
